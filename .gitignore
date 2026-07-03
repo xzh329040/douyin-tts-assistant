@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.env
+*.log
+.vscode/
+.idea/
+*.spec
+.superpowers/
